@@ -6,7 +6,7 @@
 ---
 
 ## 🎓 Education  
-- **Bachelor of Science in Computer Science** – (CGPA: 3.5) 🎓  
+- **Bachelor of Science in Computer Science**  🎓  
 
 ---
 
@@ -26,13 +26,17 @@
 ## 💼 Work Experience  
 - **Mobile App Developer** – Disruptive AI 📈  
 - **Mobile App Developer** – Markalytics💻  
+- **Full Stack Developer** – IT Solutions (Current)  
 
 
 ---
 
 ## 🚀 Projects  
-- **Premier Private Gp** – 
+- **Premier Private Gp**
+- **AR Based Footwear Application** 
 - **Image Enhancer And Editor**
+- **Object Remover**
+- **Background Remover**
 - **Dardoor**
 - **Speech Emotion And Recongnition**
 - **Quran App**
