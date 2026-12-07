@@ -1,73 +1,85 @@
-# Hira Tanveer
+<h1 align="center">Hi, I'm Hira Tanveer 👋</h1>
+<h3 align="center">Full-Stack &amp; Mobile Developer · Angular · ASP.NET Core · Flutter · SQL Server · AI Agents</h3>
 
-**Full-Stack Developer** · Islamabad, Pakistan
-Enterprise systems, mobile applications, and AI agents.
+<p align="center">
+  <a href="https://hiraa001.github.io"><img src="https://img.shields.io/badge/Portfolio-hiraa001.github.io-a3e635?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/hira-tanveer-09ab62270/"><img src="https://img.shields.io/badge/LinkedIn-Hira%20Tanveer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:hiratanveer1430@gmail.com"><img src="https://img.shields.io/badge/Email-hiratanveer1430%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-I spend most of my time inside legacy enterprise systems — an Angular front end on a
-Node.js backend, a second platform built in VB.NET and C#, and SQL stored procedures
-carrying the business logic underneath both. The work is mostly reading code that came
-with no documentation, working out why it behaves the way it does, and leaving it more
-reliable than I found it.
-
-Alongside that I design Claude Code agents: for security, performance, UI, UX and
-SOLID-principle review, and for pulling data from multiple sources into consolidated
-Metabase dashboards.
-
-Before this I spent two years building mobile apps in Flutter, Dart, Kotlin and Java.
+I build **enterprise web platforms**, **mobile apps that are live on the App Store and Google Play**, and **AI agents** that automate real engineering work. Over three years of experience, from the UI down to the database. Based in Islamabad, Pakistan, and open to full-stack, mobile and AI roles (on-site or remote).
 
 ---
 
-## 🛠️ Tech
+## 💼 What I'm working on
 
-| | |
+**Full-Stack Developer at Alisco IT** (Sept 2025 – present)
+
+| Product | What it is | My part | Stack |
+|---|---|---|---|
+| **QAssure Hub** | The platform that runs a UK new-home structural warranty business end to end: builder applications, underwriting and pricing, insurer quotes, site registration, plot inspections and defect reports, completions, certificates, invoicing with Xero, insurer bordereaux and a client portal for builders. | Main developer across the backend and web app | ASP.NET Core 10 · ABP · EF Core · SQL Server · Angular 20 · OpenIddict · QuestPDF · Metabase |
+| **Q Mobile** | QAssure's offline-first surveyor app for Android, iOS, web and desktop: sync assigned sites, inspect plots stage by stage with photos and video, and submit safely on weak signal. | Sync, secure uploads and photo handling | Flutter · Riverpod · Drift (SQLite) · go_router |
+| **Repaiir** | A multi-client platform that runs property repair and insurance-claims work for repair contractors, from logging a job to final payment, with portals for insurers, clients and homeowners. | Finance and Xero, job costing, scheduling and client portals | VB.NET · ASP.NET Web Forms · SQL Server · Flyway · Hangfire |
+| **AI agents** | Specialised Claude Code agents for code analysis: each has one role, read-only tools and shared rules, and backs every finding with the exact file and line. | Design and build | Claude Code · prompt and agent design |
+
+## 📱 Apps I've built
+
+| App | Highlights |
 |---|---|
-| **Languages** | JavaScript · C# · VB.NET · SQL · Dart · Java · Kotlin |
-| **Backend** | Node.js · Express.js · .NET · REST APIs |
-| **Frontend & Mobile** | Angular · Flutter · Native Android |
-| **Databases & BI** | SQL (stored procedures, functions) · Metabase · Firebase |
-| **Cloud & Tools** | Microsoft Azure · Git · Postman · Android Studio |
-| **AI** | Claude · Claude Code · AI agent design · workflow automation |
-| **Architecture** | Clean Architecture · MVVM · MVC · SOLID |
+| [**Premier Private GP**](https://apps.apple.com/gb/app/premier-private-gp-healthcare/id6761839370) | Live private-healthcare app on the Meddbase platform: GP video and in-person booking, prescriptions, memberships and messaging. *(Markalytics)* |
+| [**Marine Tracker – Ship Finder**](https://play.google.com/store/apps/details?id=com.shiptracker.boat.navigation) | Live AIS vessel tracking, ship search, port schedules and sea weather. |
+| [**Magic AI – Object Remover**](https://play.google.com/store/apps/details?id=com.photo.object.remover.magic.ai.remove.objects) | EfficientDet object detection plus manual brush, lasso and rectangle tools. |
+| [**Backify – Background Remover**](https://play.google.com/store/apps/details?id=com.photo.background.remover.eraser) | One-tap background removal with ML Kit segmentation. |
+| **Quran for Life** | Recitations, translations, tafsir, prayer times, Qibla finder and verse search, online and offline. |
+| **AR Footwear Try-On** | Final-year project: augmented-reality shoe try-on with machine-learning foot-size prediction. |
 
-*Academic:* Python and Machine Learning — university coursework and final-year projects.
+## 🧪 Open source
 
----
+- [**Image-Colorizer**](https://github.com/hiraa001/Image-Colorizer) — FastAPI service that colourises black-and-white photos with DeOldify.
+- [**image-enhancer**](https://github.com/hiraa001/image-enhancer) — FastAPI + Docker super-resolution service using an RRDB (ESRGAN-style) network.
+- [**hiraa001.github.io**](https://github.com/hiraa001/hiraa001.github.io) — my portfolio site, plain HTML, CSS and JavaScript.
 
-## 💼 Experience
+## 🛠️ Tech I use
 
-- **AI Automation Engineer** — Aivigil · May 2026 – Present
-- **Full-Stack Developer** — Alisco IT · Sept 2025 – Present
-- **Mobile App Developer** — Markalytics · Jul 2024 – Sept 2025
-- **Mobile App Developer** — Disruptive AI · Jun 2023 – May 2024
+**Frontend** &nbsp;
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
----
+**Backend** &nbsp;
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-## 🚀 Projects
+**Mobile** &nbsp;
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-> Each of these would land harder with one line saying what it does and what it was
-> built with. A reader who doesn't already know the project can't tell an AR shopping
-> app from a university assignment.
+**Data** &nbsp;
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite%20(Drift)-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=flat-square&logo=metabase&logoColor=white)
 
-- **Premier Private GP**
-- **AR-Based Footwear Application**
-- **Image Enhancer and Editor**
-- **Object Remover**
-- **Background Remover**
-- **Dardoor**
-- **Speech Emotion Recognition**
-- **Quran App**
+**AI &amp; tools** &nbsp;
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
+**Practices:** Clean Architecture · SOLID · code review · debugging legacy code · Agile
 
 ## 🎓 Education
 
-**Bachelor of Computer Science** — National University of Modern Languages (NUML)
-Sept 2020 – Jun 2024 · CGPA 3.5 / 4.0
+**BS Computer Science**, National University of Modern Languages (NUML), Islamabad · 2020 – 2024 · CGPA 3.5 / 4.0
 
 ---
 
-## 📫 Contact
-
-📧 [hiratanveer1430@gmail.com](mailto:hiratanveer1430@gmail.com)
-🔗 [LinkedIn](https://www.linkedin.com/in/hira-tanveer-09ab62270/)
-🐙 [GitHub](https://github.com/hiraa001)
+<p align="center">Most of my professional work is in private company repositories. See my <a href="https://hiraa001.github.io">portfolio</a> for screenshots and details.</p>
