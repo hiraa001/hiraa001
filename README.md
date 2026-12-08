@@ -44,6 +44,17 @@ I build **enterprise web platforms**, **mobile apps that are live on the App Sto
 
 Each one has tests, a demo mode that runs without an API key, and a README with screenshots.
 
+## 🧩 Web & mobile projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**job-tracker-angular**](https://github.com/hiraa001/job-tracker-angular) · [demo](https://hiraa001.github.io/demos/job-tracker-angular/) | A drag-and-drop board for job applications, with follow-up reminders and stats. | Angular 20 · signals · CDK |
+| [**repair-booking**](https://github.com/hiraa001/repair-booking) · [demo](https://hiraa001.github.io/demos/repair-booking/) | Customers book repairs into arrival windows; staff assign engineers on a week calendar. No double booking. | ASP.NET Core · EF Core · Angular |
+| [**expense-splitter-api**](https://github.com/hiraa001/expense-splitter-api) | Shared-expense REST API with balances and a fewest-payments settle-up. | Node.js · TypeScript · Express · SQLite · JWT |
+| [**inspection-app-flutter**](https://github.com/hiraa001/inspection-app-flutter) · [demo](https://hiraa001.github.io/demos/inspection-app-flutter/) | Offline-first inspections with photos and an outbox that syncs and retries safely. | Flutter · Riverpod · Hive CE |
+| [**expense-tracker-flutter**](https://github.com/hiraa001/expense-tracker-flutter) · [demo](https://hiraa001.github.io/demos/expense-tracker-flutter/) | Income and spending by category, a monthly budget and charts. | Flutter · Riverpod · fl_chart |
+| [**weather-compose**](https://github.com/hiraa001/weather-compose) | Native Android weather: city search, 24-hour and 7-day forecast. | Kotlin · Jetpack Compose · Retrofit |
+
 ## 🧪 More open source
 
 - [**Image-Colorizer**](https://github.com/hiraa001/Image-Colorizer) — FastAPI service that colourises black-and-white photos with DeOldify.
