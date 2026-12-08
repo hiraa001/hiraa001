@@ -33,7 +33,18 @@ I build **enterprise web platforms**, **mobile apps that are live on the App Sto
 | **Quran for Life** | Recitations, translations, tafsir, prayer times, Qibla finder and verse search, online and offline. |
 | **AR Footwear Try-On** | Final-year project: augmented-reality shoe try-on with machine-learning foot-size prediction. |
 
-## 🧪 Open source
+## 🤖 AI automation projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**ad-insights-agent**](https://github.com/hiraa001/ad-insights-agent) | A Claude tool-use agent that turns AdMob and Google Ads exports into anomaly alerts and a daily report; every number it states is checked against its tool results. | Python · Claude API · SQLite · Metabase |
+| [**sql-guard-mcp**](https://github.com/hiraa001/sql-guard-mcp) | An MCP server that lets Claude explore and query SQL Server safely: read-only, every query parsed and checked, row and time limits. | TypeScript · MCP · SQL Server |
+| [**invoice-extractor-ai**](https://github.com/hiraa001/invoice-extractor-ai) | Claude vision reads invoices and receipts into validated data, checks VAT and totals, and exports to Excel and a Xero-ready CSV. | Python · Structured outputs · FastAPI |
+| [**email-triage-ai**](https://github.com/hiraa001/email-triage-ai) | Classifies a shared inbox, extracts details, sets an explainable priority and drafts replies for human approval; ignores instructions hidden in emails. | TypeScript · Express · SQLite |
+
+Each one has tests, a demo mode that runs without an API key, and a README with screenshots.
+
+## 🧪 More open source
 
 - [**Image-Colorizer**](https://github.com/hiraa001/Image-Colorizer) — FastAPI service that colourises black-and-white photos with DeOldify.
 - [**image-enhancer**](https://github.com/hiraa001/image-enhancer) — FastAPI + Docker super-resolution service using an RRDB (ESRGAN-style) network.
